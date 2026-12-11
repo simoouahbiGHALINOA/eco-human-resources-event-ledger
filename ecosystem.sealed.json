@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-human-resources-event-ledger",
+  "iv": "x3lJnHq3Sk8gXfKl",
+  "authTag": "gd3Za2kJCMnyyOG0OXbe9A",
+  "ciphertext": "fDFKuC-vAyy7zFMI6nvrhCW6HgpKSqBqPb8fKfRxycwePv-cG_cepf0ocTl9TSR26KTu0EhTanxB_YwuaM2bWQogpOPI8SDHbX7L2EEtRyWNBZN2W5sNzLLn_I0KJjFsGnfLL6ZWhbocMW_BThXs7oK7_zYDwSMcXn8ZCPu9irzDnubicwcWcH1Q6FewreCshHcUgBUkstiCXExZnMfcn8p45g94qT2wJ_wkGwiDX9sxsubSW5RZM-TlWXOtXIhKM7vPhyY1R5rD-HMtQWQdonMvsGaYePaXRWlo7GF_2luFALzfbelpW3W6-rI_q_WdHiRjnGXczqOIKicZVtQ0RiItgZHg7aCvorjfWfX3ZF378Q3oP-JDqSaUf2kCo09iW2stlr8fVeaYbMRKbxEmOEutcLOsm62awYwq3QwA8-lTggJJDcXsc0bXS9KvkuSgaluw1iejlmgDgm1o97fu2QJ9L28U-fangj_VaMNv_tdaoQabeA8_Hs55xpoVXnT9sjSR0G35Zpcaw2eNkN16_TYhvlvcL8aWio1ihKHZOp_GHH9KXb-Jy6bQQMTzPmVQ0wS2TZOuFHeXhuiV8WBawOvdojpKSzkol79Og0evjT9spQM99NELBz5Wsmy4q4084Fx8MUTCiVq-QBZ70_wQ-wRYD69erdjVOnVqcF74EgWzmhhlg7X5EUziRqtjDUX-p4d6F0wLo-GbTwgDTk_BED6mIc0moQGBfjwWopVUOjI-kd4TfeIbhA3WiNkFnODkNa3lyxyCp66XraJNoK29aWkWDVCoRA",
+  "encryptedAt": "2026-12-11T08:31:58.252Z"
+}
