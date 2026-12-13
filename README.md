@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 Project and live website
+## 🌿 🧭 📜 📒 🧰 🧋 🦒 Human Resources Event Ledger
 
-**Human Resources Event Ledger** - Append-only Python SHA-256 ledger for verifiable human-resources events.
+**About:** Append-only Python SHA-256 ledger for verifiable human-resources events.
 
 🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-human-resources-event-ledger/](https://simoouahbighalinoa.github.io/eco-human-resources-event-ledger/)
 
-🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
 
 ✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
