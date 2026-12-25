@@ -1,5 +1,5 @@
 {
-  "name": "eco-human-resources-event-ledger",
+  "name": "@eco/human-resources-event-ledger",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
